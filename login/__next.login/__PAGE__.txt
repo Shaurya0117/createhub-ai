@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/createhub-ai/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/createhub-ai/_next/static/chunks/3xmd4j-w5jn6g.js"
+5:"/createhub-ai/_next/static/chunks/2m1khgi44vq54.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"/createhub-ai/_next/static/chunks/0b4vgrpqc116c.js"
+d:I[94765,["$3","$4","$5","$c"],"LoginForm"]
+e:I[97367,["$3","$4","$5"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"relative flex min-h-[calc(100svh-140px)] items-center justify-center overflow-hidden px-4 py-12 sm:px-6 lg:px-8","children":[["$","div",null,{"aria-hidden":"true","className":"pointer-events-none absolute top-10 left-1/2 h-64 w-[520px] -translate-x-1/2 rounded-full bg-amber-400/10 blur-3xl"}],["$","div",null,{"className":"relative w-full max-w-md space-y-6","children":[["$","div",null,{"className":"text-center","children":[["$","span",null,{"className":"inline-flex rounded-full border border-gold/35 bg-surface px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-widest text-gold","children":"Creator Account"}],["$","h1",null,{"className":"mt-4 font-display text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl","children":["Welcome to ","CreateHub AI"]}],["$","p",null,{"className":"mt-2 text-sm text-muted","children":"Sign in to personalize your creative workspace and upcoming AI quota preferences."}]]}],["$","$Ld",null,{}]]}]]}],[["$","script","script-0",{"src":"/createhub-ai/_next/static/chunks/0b4vgrpqc116c.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
+1:[["children",{"s":"login","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sign In — CreateHub AI | CreateHub AI"}],["$","meta","1",{"name":"description","content":"Sign in or create a CreateHub AI creator profile to access your tools studio workspace."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","meta","3",{"property":"og:title","content":"CreateHub AI — Create. Edit. Convert. Grow."}],["$","meta","4",{"property":"og:description","content":"All-in-one online creative toolkit with fast, privacy-first image tools, YouTube creator utilities, and AI-powered content generators."}],["$","meta","5",{"property":"og:site_name","content":"CreateHub AI"}],["$","meta","6",{"property":"og:image","content":"https://shaurya0117.github.io/createhub-ai/og-default.svg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"CreateHub AI — Create. Edit. Convert. Grow."}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"CreateHub AI — Create. Edit. Convert. Grow."}],["$","meta","13",{"name":"twitter:description","content":"All-in-one online creative toolkit with fast, privacy-first image tools, YouTube creator utilities, and AI-powered content generators."}],["$","meta","14",{"name":"twitter:image","content":"https://shaurya0117.github.io/createhub-ai/og-default.svg"}],["$","link","15",{"rel":"icon","href":"/createhub-ai/icon.svg?icon.1seoxv667lndq.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"u":"$@18","b":"UGfGazSmYMsbXcBZmZrUh"}
+10:null
+18:true
+a:300
+a:C
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"

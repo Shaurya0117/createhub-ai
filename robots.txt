@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://shaurya0117.github.io/createhub-ai/sitemap.xml
